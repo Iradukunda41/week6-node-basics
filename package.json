@@ -1,0 +1,10 @@
+{
+  "name": "week6-node-basics",
+  "version": "1.0.0",
+  "description": "Week 6 Day 4 classwork: Node warm-ups and a notes CLI",
+  "type": "module",
+  "scripts": {
+    "sysinfo": "node sysinfo.js",
+    "weather": "node kigali-weather.js"
+  }
+}
